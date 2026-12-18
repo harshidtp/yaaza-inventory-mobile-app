@@ -39,3 +39,9 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+.env
+.env.*
+!.env.exampleapp/(tabs)/index.backup.tsx
+package-lock.backup.json
+assets/images/backup-before-yaaza-brand/
